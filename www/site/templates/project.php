@@ -2,7 +2,8 @@
 <h1 class="sr-only"><?= $page->title()->esc() ?></h1>
 <article class="project-canvas project-sequence" aria-label="<?= $page->title()->esc('attr') ?>">
   <?php foreach ($rows as $row): ?>
-    <div class="layout" id="section-<?= esc($row->id(), 'attr') ?>">
+    <div class="layout" id="section-<?= $rows->indexOf($row) + 1 ?>">
+      <span class="frame-anchor" id="section-<?= esc($row->id(), 'attr') ?>" aria-hidden="true"></span>
       <?php foreach ($row->columns() as $column): ?>
         <div class="column" style="--span: <?= $column->span() ?>">
           <?php foreach ($column->blocks() as $block): $target = 'block-' . $block->id(); ?>

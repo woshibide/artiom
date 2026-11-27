@@ -10,7 +10,7 @@
           <a class="tile text-tile" data-route href="<?= $project->url() ?>"><?= $project->title()->esc() ?></a>
         <?php endif ?>
         <?php foreach ($entries as $i => $entry): $n = $i + 1; ?>
-          <a class="tile" data-route href="<?= $project->url() ?><?= $i > 0 && $entry['target'] ? '#' . esc($entry['target'], 'attr') : '' ?>"
+          <a class="tile" data-route href="<?= $project->url() ?><?= $i > 0 && $entry['target'] ? '#' . $n : '' ?>"
              aria-label="<?= $project->title()->esc('attr') ?><?php if ($project->year()->isNotEmpty()): ?>, <?= $project->year()->esc('attr') ?><?php endif ?>, image <?= $n ?> of <?= count($entries) ?>">
             <?php if ($entry['file']): ?>
               <?php snippet('photo', ['image' => $entry['file'], 'sizes' => '(max-width: 550px) 50vw, (max-width: 800px) 33vw, 210px']) ?>

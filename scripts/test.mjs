@@ -128,7 +128,7 @@ try {
     assert.ok(numerals.every(([x, y], i) => x === numerals[0][0] && (!i || y < numerals[i - 1][1])));
     assert.equal(await page.locator('.counter [aria-current] span').evaluate(el => getComputedStyle(el).backgroundColor), 'rgb(255, 255, 255)');
     await page.getByRole('link', {name:'Section 2', exact:true}).click();
-    await page.waitForURL('**#section-*');
+    await page.waitForURL('**#section-2');
     assert.equal(await page.locator('[data-count]').textContent(), '2 / ' + await rows.count());
     await page.reload();
     await rows.nth(1).waitFor();
@@ -138,7 +138,8 @@ try {
     const tile = page.locator('.tile').nth(1);
     const target = new URL(await tile.getAttribute('href')).hash;
     await tile.click();
-    await page.locator('.project-canvas ' + target).waitFor();
+    assert.equal(target, '#2');
+    await page.locator('.project-canvas [id="2"]').waitFor({ state: 'attached' });
     await page.waitForFunction(() => {
       const rect = document.getElementById(location.hash.slice(1))?.getBoundingClientRect();
       return rect && rect.top < innerHeight && rect.bottom > 0;
@@ -168,12 +169,12 @@ try {
     }
     function sample() {
       const rect = bar.getBoundingClientRect();
-      result.stable &&= bar === document.querySelector('.info-bar') && getComputedStyle(bar).opacity === '1'
+      result.stable &&= bar === document.querySelector('.info-bar')
         && rect.x === initial.x && rect.y === initial.y && rect.width === initial.width;
       result.pageBlur ||= fading(document.querySelector('main'));
-      result.textBlur ||= fading(bar.querySelector('summary > span'));
+      result.textBlur ||= fading(bar) && fading(bar.querySelector('.sign')) && fading(bar.querySelector('summary > span'));
       const sides = document.querySelectorAll('.project-controls > :is(.back, .counter)');
-      if (sides.length === 2 && Array.from(sides).every(fading)) {
+      if (sides.length === 2 && Array.from(sides).every(fading) && parseFloat(getComputedStyle(sides[0]).translate) > 0 && parseFloat(getComputedStyle(sides[1]).translate) < 0) {
         if (bar.parentElement.classList.contains('changing')) result.sidesLeave = true;
         else result.sidesEnter = true;
       }

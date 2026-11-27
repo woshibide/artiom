@@ -45,6 +45,10 @@ function enhance(outlet) {
     }
     const savedScroll = destination ? destination.scroll : history.state?.scroll;
     const target = savedScroll == null ? document.getElementById(location.hash.slice(1)) : null;
+    const photoAnchor = target?.querySelector(':scope > .frame-anchor[id^="frame-"]');
+    const legacySection = target?.matches('.frame-anchor[id^="section-"]');
+    const shortId = legacySection ? target.parentElement.id : photoAnchor?.id.slice('frame-'.length);
+    if (shortId) history.replaceState(history.state, '', '#' + shortId);
     const page = setupPage(main, controls, listeners.signal, target);
     pageScroll = page.position;
     if (target) target.scrollIntoView({ behavior: 'instant' });

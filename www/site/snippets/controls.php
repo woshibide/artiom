@@ -8,7 +8,7 @@
       <summary aria-label="Choose page section"><span data-count>Sections</span></summary>
       <nav aria-label="Project sections">
         <?php foreach ($rows as $row): $n = $rows->indexOf($row) + 1; ?>
-          <a href="#section-<?= esc($row->id(), 'attr') ?>" aria-label="Section <?= $n ?>"><span><?= $n ?></span></a>
+          <a href="#section-<?= $n ?>" aria-label="Section <?= $n ?>"><span><?= $n ?></span></a>
         <?php endforeach ?>
       </nav>
     </details>

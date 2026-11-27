@@ -148,6 +148,7 @@ main:focus { outline: none; }
   padding-inline: var(--inset);
 }
 .layout {
+  position: relative;
   display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-4);
   padding-block: var(--inset);
   scroll-snap-align: start;
@@ -178,18 +179,28 @@ main:focus { outline: none; }
 .layout figcaption { font: var(--type-small)/1.3 var(--mono); }
 .empty { padding: var(--inset); }
 .page-enter-active, .page-leave-active,
-.project-controls > :is(.back, .counter),
-.info-bar summary > span:first-child, .info-scroll {
+.project-controls > *,
+.info-bar summary > span, .info-scroll {
   transition: opacity var(--route-duration) var(--ease), filter var(--route-duration) var(--ease);
 }
 .page-enter-from, .page-leave-to,
 .changing > :is(.back, .counter),
-.changing .info-bar summary > span:first-child, .changing .info-scroll {
+.changing .info-bar summary > span, .changing .info-scroll {
   opacity: 0;
   filter: blur(var(--route-blur));
 }
+/* Keep the dock visible as the smaller controls tuck toward its edges. */
+.project-controls .info-bar { z-index: 1; }
+.changing .info-bar { opacity: .8; filter: blur(.0625rem); }
+.back { --dock-travel: var(--space-4); }
+.counter { --dock-travel: calc(-1 * var(--space-4)); }
+.project-controls > :is(.back, .counter) {
+  transition-property: opacity, filter, translate;
+}
+.changing > :is(.back, .counter) { translate: var(--dock-travel) 0; }
 @starting-style {
   .project-controls > :is(.back, .counter) {
+    translate: var(--dock-travel) 0;
     opacity: 0;
     filter: blur(var(--route-blur));
   }
