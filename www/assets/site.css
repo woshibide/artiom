@@ -1,9 +1,9 @@
 :root {
   --color-paper: #000;
-  --color-text: #e1e1e1;
+  --color-text: #ffffffd9;
   --color-control: #101010;
   --color-placeholder: #f4f4f4;
-  --color-control-label: #fff;
+  --color-current-section: #fff;
   --color-project-backing: #fff;
   --color-focus: #3178dc;
 
@@ -58,10 +58,10 @@ main:focus { outline: none; }
   pointer-events: none; transition: opacity .18s;
 }
 .tile img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--photo-radius, 0); corner-shape: squircle; }
-.text-tile { padding: var(--gap); background: var(--color-placeholder); }
+.text-tile { color: var(--color-control); padding: var(--gap); background: var(--color-placeholder); }
 .overlay {
   position: absolute; inset: auto var(--gap) var(--gap); display: flex; align-items: end; gap: var(--space-1);
-  color: var(--color-control-label); mix-blend-mode: difference; pointer-events: none; opacity: 0; transition: opacity .18s;
+  color: var(--color-text); mix-blend-mode: difference; pointer-events: none; opacity: 0; transition: opacity .18s;
 }
 .project-year { margin-left: auto; font-family: var(--mono); }
 .series:has(.tile:focus-visible) { --backing-opacity: 1; --photo-radius: var(--selection-radius); }
@@ -71,7 +71,7 @@ main:focus { outline: none; }
   .tile:hover .overlay { opacity: 1; }
 }
 .info-bar, .back, .counter {
-  color: var(--color-control-label);
+  color: var(--color-text);
   background: var(--color-control);
   border-radius: var(--control-radius);
   corner-shape: squircle;
@@ -137,7 +137,7 @@ main:focus { outline: none; }
   --control-radius: .625rem;
   border-radius: var(--control-radius); corner-shape: squircle;
 }
-.counter a[aria-current] span { color: var(--color-control); background: var(--color-control-label); }
+.counter a[aria-current] span { color: var(--color-control); background: var(--color-current-section); }
 .counter a:hover span { text-decoration: underline; }
 :root:has(.project-canvas) { scroll-snap-type: y mandatory; }
 .project-sequence {
@@ -249,7 +249,7 @@ main:focus { outline: none; }
 .gallery-image, .gallery-image img { width: 100%; height: 100%; }
 .gallery-image img { object-fit: contain; }
 .gallery-view button, .gallery-link {
-  position: absolute; border: 0; margin: 0; color: var(--color-control-label); background: transparent;
+  position: absolute; border: 0; margin: 0; color: var(--color-text); background: transparent;
   mix-blend-mode: difference; cursor: pointer;
 }
 .gallery-view :focus-visible { outline-offset: calc(-1 * var(--space-1)); }
