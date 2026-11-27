@@ -16,7 +16,7 @@ if ($bootstrap && !$input) {
 $root = dirname(__DIR__, 2);
 require $root . '/kirby/bootstrap.php';
 $kirby = new Kirby(['roots' => ['index' => $root]]);
-$account = json_decode($input, true, flags: JSON_THROW_ON_ERROR);
+$account = json_decode($bootstrap ? (base64_decode($input, true) ?: '') : $input, true);
 if (!filter_var($account['email'] ?? '', FILTER_VALIDATE_EMAIL) || strlen($account['password'] ?? '') < 24) {
     throw new RuntimeException('Invalid account details.');
 }
