@@ -31,7 +31,7 @@
       <?php endif ?>
     </dl>
     <?php if (!$project): ?>
-      <small>© <?= date('Y') ?>, <?= $site->title()->esc() ?></small>
+      <small>Information was last updated on the <time datetime="2026-11-27">27th of November 2026</time>.</small>
     <?php endif ?>
   </div>
 </details>

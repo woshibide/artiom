@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" sizes="32x32" href="<?= esc(url('assets/favicon.png'), 'attr') ?>">
   <title><?= $page->title()->esc() ?> / <?= $site->title()->esc() ?></title>
   <meta property="og:image" content="<?= esc(url('assets/home-preview.jpg'), 'attr') ?>">
   <?php if (is_file(kirby()->root('assets') . '/fonts/ABCAreal-Regular.woff2') && is_file(kirby()->root('assets') . '/fonts/ABCArealSemiMono-Regular.woff2')): ?>

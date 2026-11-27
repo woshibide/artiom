@@ -30,7 +30,7 @@ if (is_dir($out)) {
     throw new RuntimeException('Choose a clean checkout or move dist before exporting.');
 }
 Dir::make($out);
-$assets = ['site.css', 'home-preview.jpg', 'js/navigation.js', 'js/viewer.js', 'js/gallery.js', 'js/vue.runtime.esm-browser.prod.js'];
+$assets = ['site.css', 'favicon.png', 'home-preview.jpg', 'js/navigation.js', 'js/viewer.js', 'js/gallery.js', 'js/vue.runtime.esm-browser.prod.js'];
 $media = [];
 foreach ($routes as $path => $page) {
     $html = $page->render();
