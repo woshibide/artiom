@@ -6,6 +6,7 @@ build:
     - cp -R www/content www/site/release/initial-content
   postDeployCommands:
     - php site/release/seed.php
+    - php site/release/account.php --bootstrap
 distribution:
   gitSourceDirectory: www
   strategy: replace

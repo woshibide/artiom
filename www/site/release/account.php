@@ -2,20 +2,28 @@
 
 declare(strict_types=1);
 
-// Run via SSH. The private password is supplied through stdin.
+// Accept private input over SSH or during the initial managed deployment.
 if (PHP_SAPI !== 'cli') {
     http_response_code(404);
     exit;
 }
 
+$bootstrap = ($argv[1] ?? '') === '--bootstrap';
+$input = $bootstrap ? getenv('ARTIOM_PANEL_BOOTSTRAP') : stream_get_contents(STDIN);
+if ($bootstrap && !$input) {
+    exit;
+}
 $root = dirname(__DIR__, 2);
 require $root . '/kirby/bootstrap.php';
 $kirby = new Kirby(['roots' => ['index' => $root]]);
-$account = json_decode(stream_get_contents(STDIN), true, flags: JSON_THROW_ON_ERROR);
+$account = json_decode($input, true, flags: JSON_THROW_ON_ERROR);
 if (!filter_var($account['email'] ?? '', FILTER_VALIDATE_EMAIL) || strlen($account['password'] ?? '') < 24) {
     throw new RuntimeException('Invalid account details.');
 }
-if ($kirby->users()->findBy('email', $account['email'])) {
+if ($existing = $kirby->users()->findBy('email', $account['email'])) {
+    if ($bootstrap && $existing->role()->id() === 'admin') {
+        exit;
+    }
     throw new RuntimeException('Account already exists.');
 }
 $kirby->impersonate('kirby');
