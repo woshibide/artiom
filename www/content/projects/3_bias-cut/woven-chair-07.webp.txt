@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Underside of the woven sling seat
+
+----
+
+Uuid: b541e510deb64a8f

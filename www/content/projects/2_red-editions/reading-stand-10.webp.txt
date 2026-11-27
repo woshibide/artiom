@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Red publication rack beside a table in a reading room
+
+----
+
+Uuid: 2ccab003090d4dde

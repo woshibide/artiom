@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Blue webbing wrapped around the end of a chrome tube
+
+----
+
+Uuid: 8607cb1757f343c0

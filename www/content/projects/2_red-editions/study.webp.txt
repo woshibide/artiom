@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Close view of a monochrome printed spread
+
+----
+
+Uuid: 19bd80c7d2874a38

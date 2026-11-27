@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Pinned cobalt textile folded on a pale surface
+
+----
+
+Uuid: b670096de83a43d0

@@ -1,0 +1,9 @@
+title: Project archive
+options:
+  changeStatus: false
+  changeSlug: false
+  delete: false
+sections:
+  projects:
+    type: pages
+    templates: [project]

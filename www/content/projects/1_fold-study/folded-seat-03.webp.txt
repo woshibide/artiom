@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Scale models of the chair and side table on a plywood base
+
+----
+
+Uuid: 599462a1e8244d17

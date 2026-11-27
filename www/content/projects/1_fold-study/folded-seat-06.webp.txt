@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Sheet aluminium being formed under the press
+
+----
+
+Uuid: 19b222d04e774481

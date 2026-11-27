@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Red clothbound book resting in the magazine shelf
+
+----
+
+Uuid: f930c946095c45ab

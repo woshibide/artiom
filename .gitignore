@@ -1,0 +1,14 @@
+.DS_Store
+/.local/
+/DESIGN-BRIEF.md
+/ABC Areal*/
+/kirby-portfolios-main/
+/node_modules/
+/www/vendor/
+/www/kirby/
+/www/assets/js/vue.runtime.esm-browser.prod.js
+/www/site/logs/
+/www/.jobs/
+/www/site/config/.license*
+/www/assets/fonts/*.woff2
+/dist/

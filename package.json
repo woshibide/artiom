@@ -1,0 +1,11 @@
+{
+  "name": "artiom-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "cp node_modules/vue/dist/vue.runtime.esm-browser.prod.js www/assets/js/",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {"vue": "^3.5.0"},
+  "devDependencies": {"playwright": "^1.55.0"}
+}

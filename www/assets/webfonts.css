@@ -1,0 +1,10 @@
+@font-face {
+  font-family: Areal;
+  src: url('fonts/ABCAreal-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Areal Mono';
+  src: url('fonts/ABCArealSemiMono-Regular.woff2') format('woff2');
+  font-display: swap;
+}

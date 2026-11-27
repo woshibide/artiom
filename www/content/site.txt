@@ -1,0 +1,18 @@
+Title: Artiom Iacob
+
+----
+
+Descriptor: I start with small gestures. I bend a strip of metal, crease a sheet of paper or pull a piece of cloth taut. I turn the work in the light until I find an angle where I can see what the material has done in response. Sometimes the part I want to keep is barely visible in the object itself. It shows up in the photograph as a thin shadow along a fold.
+
+----
+
+Introlinks:
+
+- label: Instagram
+  destination: https://www.instagram.com/
+- label: Are.na
+  destination: https://www.are.na/
+- label: Substack
+  destination: https://substack.com/
+- label: LinkedIn
+  destination: https://www.linkedin.com/

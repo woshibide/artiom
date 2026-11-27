@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Weave sample, strap and buckle on a timber bench
+
+----
+
+Uuid: 88b40b08ade34251

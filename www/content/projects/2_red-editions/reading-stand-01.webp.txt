@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Vermilion steel reading stand against a concrete wall
+
+----
+
+Uuid: 8d6d878e25784ce2

@@ -1,0 +1,9 @@
+title: Project image
+accept:
+  mime: image/jpeg, image/png, image/webp, image/avif, image/gif
+fields:
+  alt:
+    type: text
+    label: Image description
+  caption:
+    type: text

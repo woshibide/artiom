@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Cobalt sling chair on a bent chrome frame
+
+----
+
+Uuid: 547751a1e8774499

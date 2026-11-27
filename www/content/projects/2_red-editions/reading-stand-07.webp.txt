@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Five orange and red powder-coat samples on a workbench
+
+----
+
+Uuid: a96e834270bf42df

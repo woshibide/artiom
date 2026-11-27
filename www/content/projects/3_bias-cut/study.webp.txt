@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: A steel pin holding the edge of the cloth
+
+----
+
+Uuid: f4efbb1c753f411e

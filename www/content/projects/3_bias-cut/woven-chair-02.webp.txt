@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Upholsterer threading blue webbing through a chair frame
+
+----
+
+Uuid: c73f4895621d439c

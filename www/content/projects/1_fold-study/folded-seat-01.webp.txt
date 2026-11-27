@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Brushed aluminium chair and matching side table in a white studio
+
+----
+
+Uuid: 6ff9d390ce364937

@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Side profile of the woven lounge chair
+
+----
+
+Uuid: d671ec16047b4700

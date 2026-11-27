@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Interlocking painted steel tabs at a shelf joint
+
+----
+
+Uuid: f9d8332797584a01

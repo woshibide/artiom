@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Rear three-quarter view of the completed sling chair
+
+----
+
+Uuid: 56ce187d1f3b43eb

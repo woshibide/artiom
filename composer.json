@@ -1,0 +1,8 @@
+{
+  "name": "artiom/workspace",
+  "description": "Local portfolio commands",
+  "scripts": {
+    "start": ["Composer\\Config::disableProcessTimeout", "sh scripts/start.sh"],
+    "check": "sh scripts/check.sh"
+  }
+}

@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Curved chrome rail against a plywood bending form
+
+----
+
+Uuid: 19604a6a499e4bcd

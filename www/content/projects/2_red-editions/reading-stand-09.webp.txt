@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Press brake forming the edge of a steel shelf
+
+----
+
+Uuid: f2ded2b146cd48ba

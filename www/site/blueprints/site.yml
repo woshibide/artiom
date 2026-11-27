@@ -1,0 +1,43 @@
+title: Portfolio
+tabs:
+  work:
+    label: Projects
+    sections:
+      projects:
+        type: pages
+        parent: site.find("projects")
+        label: Projects
+        templates: [project]
+        layout: cards
+        image:
+          query: page.archiveCover
+          cover: true
+          ratio: 3/2
+  settings:
+    label: Site details
+    fields:
+      descriptor:
+        label: Artist statement
+        help: Shown as one paragraph in the homepage information bar.
+        type: textarea
+        buttons: false
+      introLinks:
+        label: Intro links
+        type: structure
+        fields:
+          label:
+            label: Display text
+            type: text
+            required: true
+          destination:
+            label: URL
+            type: url
+            required: true
+      publicEmail:
+        label: Public contact email
+        type: email
+      services:
+        label: Services
+        type: textarea
+        buttons: false
+        help: Enter one service per line.

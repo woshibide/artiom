@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Pair of folded chairs flanking a low aluminium table
+
+----
+
+Uuid: d71519b983fd4efd

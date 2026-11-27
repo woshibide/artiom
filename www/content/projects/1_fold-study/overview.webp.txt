@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Bent aluminium loop on pale blue paper
+
+----
+
+Uuid: 00201ab1f2f54586

@@ -1,0 +1,21 @@
+apiVersion: 1.0
+build:
+  buildCommands:
+    - composer install --working-dir=www --no-dev --prefer-dist --no-interaction --optimize-autoloader
+    - npm ci --omit=dev && npm run build
+    - cp -R www/content www/site/release/initial-content
+  postDeployCommands:
+    - php site/release/seed.php
+distribution:
+  gitSourceDirectory: www
+  strategy: replace
+  excludePatterns:
+    - /content
+    - /media
+    - /site/accounts
+    - /site/sessions
+    - /site/cache
+    - /site/logs
+    - /site/config/.license
+    - /site/.license
+    - /assets/fonts

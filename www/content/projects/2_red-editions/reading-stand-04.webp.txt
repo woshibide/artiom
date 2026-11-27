@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Front elevation of the three-tier publication rack
+
+----
+
+Uuid: 48089300156c44d1

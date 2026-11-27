@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Side view of the aluminium fold
+
+----
+
+Uuid: 9ecfef349e244821

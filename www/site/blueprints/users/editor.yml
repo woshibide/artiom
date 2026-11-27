@@ -1,0 +1,13 @@
+title: Portfolio editor
+permissions:
+  access:
+    users: false
+    system: false
+    languages: false
+  users: false
+  user:
+    changeRole: false
+    delete: false
+  site:
+    changeTitle: false
+    update: true

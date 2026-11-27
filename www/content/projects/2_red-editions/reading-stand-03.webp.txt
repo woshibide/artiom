@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Folded lip and perforations of the angled reading surface
+
+----
+
+Uuid: c22749c204e54bc4

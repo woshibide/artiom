@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Slotted steel blank on the fabrication bench
+
+----
+
+Uuid: 39b444b232224d68

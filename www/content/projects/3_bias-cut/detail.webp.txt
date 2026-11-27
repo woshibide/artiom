@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Close view of the open blue weave
+
+----
+
+Uuid: 36f96bc311bf4b9a

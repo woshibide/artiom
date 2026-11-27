@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Side elevation of the continuous folded chair
+
+----
+
+Uuid: f9c1878086ba4ba1

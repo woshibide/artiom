@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Stack of vermilion clothbound books
+
+----
+
+Uuid: 3c65a1b83c044fb2

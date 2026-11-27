@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Furniture sketches and sheet-metal samples on the workshop bench
+
+----
+
+Uuid: ae1f21d6857d4769

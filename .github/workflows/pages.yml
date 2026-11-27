@@ -1,0 +1,45 @@
+name: Design approval
+on:
+  push:
+    branches: [design-preview]
+  workflow_dispatch:
+concurrency:
+  group: design-preview
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/design-preview'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        id: pages
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: gd, imagick, intl, mbstring, dom
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: composer install --working-dir=www --no-dev --prefer-dist --no-interaction
+      - run: npm ci --omit=dev && npm run build
+      - run: php scripts/export.php
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Clamped bending jig built from steel and laminated timber
+
+----
+
+Uuid: 23e5861ba57d49b1

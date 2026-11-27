@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Red booklets beside an open black-and-white spread
+
+----
+
+Uuid: 2703ac8d1cfb4ab6

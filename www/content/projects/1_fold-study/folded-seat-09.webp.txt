@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Finished chair and table in afternoon workshop light
+
+----
+
+Uuid: 1ae541e927a74a4c

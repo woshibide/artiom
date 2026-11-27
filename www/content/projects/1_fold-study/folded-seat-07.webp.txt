@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Stacked aluminium seat shells before assembly
+
+----
+
+Uuid: c20ffcc3c6a8434e

@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Brushed aluminium wrapping around a rounded seat edge
+
+----
+
+Uuid: b688e4a58db54250

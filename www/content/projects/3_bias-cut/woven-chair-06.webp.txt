@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Steel buckle tensioning a blue upholstery strap
+
+----
+
+Uuid: 062eda478e844bfb

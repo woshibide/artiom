@@ -1,0 +1,9 @@
+Template: image
+
+----
+
+Alt: Detail of the brushed metal edge
+
+----
+
+Uuid: 2ea0cbd3bd54421d
